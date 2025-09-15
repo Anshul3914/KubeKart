@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="40" viewBox="0 0 220 40" role="img" aria-label="KubeKart">
+  <rect x="0" y="0" width="40" height="40" rx="8" fill="#F8D7DA"/>
+  <g transform="translate(0,0)">
+    <text x="52" y="25" font-family="DM Sans, Arial, sans-serif" font-weight="700" font-size="18" fill="#7D1B3B">KubeKart</text>
+    <text x="52" y="36" font-family="DM Sans, Arial, sans-serif" font-size="10" fill="#6B6B6B">Microservices Demo</text>
+  </g>
+</svg>
